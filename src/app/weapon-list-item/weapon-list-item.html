@@ -24,12 +24,9 @@
     <p>Damage:</p>
     <p style="text-indent: 2em">Raw: {{ weapon().damage.raw }}</p>
     <p style="text-indent: 2em">Display: {{ weapon().damage.display }}</p>
-    @if (weapon().special != null) {
+    @if (weapon().special?.length) {
       <p>Special:</p>
-      <p style="text-indent: 2em">Type: {{ weapon().special }}</p>
-      <p style="text-indent: 2em">Damage:</p>
-      <p style="text-indent: 4em">Raw: {{ weapon().special }}</p>
-      <p style="text-indent: 4em">Display: {{ weapon().special }}</p>
+      <p style="text-indent: 2em">Status: {{ weapon().special }}</p>
     } @else {
       <p>No special attribute</p>
     }
