@@ -2,7 +2,8 @@
 
 <form [formGroup]="weaponForm" (ngSubmit)="onSubmit()">
 
-  <input formControlName="name" placeholder="Name (required)" />
+<mat-form-field>
+  <input matInput formControlName="name" placeholder="Name (required)" />
   @if(weaponForm.controls.name.touched && weaponForm.controls.name.invalid) {
     <p class="error">A name is required.</p>
   }
@@ -25,32 +26,33 @@
   @if(weaponForm.controls.kind.touched && weaponForm.controls.kind.invalid) {
     <p class="error">A selection is required.</p>
   }
-  <input formControlName="rarity" placeholder="Rarity (required)" />
+  <input matInput formControlName="rarity" placeholder="Rarity (required)" />
   @if(weaponForm.controls.rarity.touched && weaponForm.controls.rarity.invalid) {
     <p class="error">A single-digit value is required.</p>
   }
-  <input formControlName="rawDamage" placeholder="Raw damage (required)" />
+  <input matInput formControlName="rawDamage" placeholder="Raw damage (required)" />
   @if(weaponForm.controls.rawDamage.touched && weaponForm.controls.rawDamage.invalid) {
     <p class="error">A damage value is required.</p>
   }
-  <input formControlName="displayDamage" placeholder="Display damage (required)" />
+  <input matInput formControlName="displayDamage" placeholder="Display damage (required)" />
   @if(weaponForm.controls.displayDamage.touched && weaponForm.controls.displayDamage.invalid) {
     <p class="error">A damage value is required.</p>
   }
-  <input formControlName="nameSpecial" placeholder="Special Name" />
-  <input formControlName="kindSpecial" placeholder="Special Type" />
-  <input formControlName="specialRawDamage" placeholder="Special Raw Damage" />
-  <input formControlName="specialDisplayDamage" placeholder="Special Display Damage" />
-  <input formControlName="affinity" placeholder="Affinity (required)" />
+  <input matInput formControlName="nameSpecial" placeholder="Special Name" />
+  <input matInput formControlName="kindSpecial" placeholder="Special Type" />
+  <input matInput formControlName="specialRawDamage" placeholder="Special Raw Damage" />
+  <input matInput formControlName="specialDisplayDamage" placeholder="Special Display Damage" />
+  <input matInput formControlName="affinity" placeholder="Affinity (required)" />
   @if(weaponForm.controls.affinity.touched && weaponForm.controls.affinity.invalid) {
     <p class="error">A value less than 4 characters is required.</p>
   }
-  <input formControlName="series" placeholder="Series (required)" />
+  <input matInput formControlName="series" placeholder="Series (required)" />
   @if(weaponForm.controls.series.touched && weaponForm.controls.series.invalid) {
     <p class="error">A series name is required</p>
   }
 
   <button type="submit" [disabled]="weaponForm.invalid">Submit Entry</button>
+</mat-form-field>
 
 </form>
 

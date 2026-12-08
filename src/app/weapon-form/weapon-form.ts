@@ -1,10 +1,13 @@
 import {Component, inject, input} from '@angular/core';
 import {FormBuilder, ReactiveFormsModule, Validators} from '@angular/forms';
 import {WeaponService} from '../services/weapon-service';
+import {MatFormField, MatInput} from '@angular/material/input';
 
 @Component({
   imports: [
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    MatFormField,
+    MatInput
   ],
   selector: 'app-weapon-form',
   styleUrl: './weapon-form.css',
