@@ -67,3 +67,7 @@ Documentation found at https://docs.wilds.mhdb.io/
 Example URL: https://wilds.mhdb.io/en/weapons?limit=10&offset=0
 
 Implemented utilizing httpResource, because I thought it looked easier than the alternative. That's the only reason. Literally.
+
+## Angular Material
+
+I don't remember the hex color I used, I just know that I based it off the color of the game's logo. That's it.
