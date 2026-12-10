@@ -1,9 +1,12 @@
 import {Component, computed, inject, input} from '@angular/core';
 import {WeaponService} from '../services/weapon-service';
 import {Router} from '@angular/router';
+import {MatButton} from '@angular/material/button';
 
 @Component({
-  imports: [],
+  imports: [
+    MatButton
+  ],
   selector: 'app-weapon-detail',
   styleUrl: './weapon-detail.css',
   templateUrl: './weapon-detail.html',

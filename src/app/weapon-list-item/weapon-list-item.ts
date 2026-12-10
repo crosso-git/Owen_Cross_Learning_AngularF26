@@ -2,10 +2,12 @@ import {Component, inject, input, output} from '@angular/core';
 import {Weapon} from '../shared/models/weapon';
 import {WeaponService} from '../services/weapon-service';
 import {RouterLink} from '@angular/router';
+import {MatButton} from '@angular/material/button';
 
 @Component({
   imports: [
-    RouterLink
+    RouterLink,
+    MatButton
   ],
   selector: 'app-weapon-list-item',
   styleUrl: './weapon-list-item.css',
