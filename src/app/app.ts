@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import {RouterLink, RouterLinkActive, RouterOutlet} from '@angular/router';
-import { WeaponList } from './weapon-list/weapon-list';
+import {MatToolbar} from '@angular/material/toolbar';
+import {MatButton} from '@angular/material/button';
 
 @Component({
-  imports: [RouterOutlet, WeaponList, RouterLink, RouterLinkActive],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, MatToolbar, MatButton],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

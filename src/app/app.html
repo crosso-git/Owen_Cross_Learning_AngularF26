@@ -5,10 +5,12 @@
 </header>
 <body>
 
-<nav class="nav-bar">
-  <a routerLink="/weapons" routerLinkActive="active">Weapon List</a>
-  <a routerLink="/weapons/add" routerLinkActive="active">Add Entry</a>
-</nav>
+<mat-toolbar>
+  <span>MHWilds Weapon Viewer</span>
+  <span class="spacer"></span>
+  <a matButton="outlined" routerLink="/weapons" routerLinkActive="active">Weapon List</a>
+  <a matButton="outlined" routerLink="/weapons/add" routerLinkActive="active">Add Entry</a>
+</mat-toolbar>
 
 <router-outlet />
 
