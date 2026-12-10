@@ -1,7 +1,6 @@
 import {Component, computed, inject, signal} from '@angular/core';
 import {WeaponListItem} from '../weapon-list-item/weapon-list-item';
 import {WeaponService} from '../services/weapon-service';
-import {RouterLink, RouterLinkActive} from '@angular/router';
 import {DecimalPipe} from '@angular/common';
 import {MatPaginator, PageEvent} from '@angular/material/paginator';
 import {httpResource} from '@angular/common/http';
@@ -11,8 +10,6 @@ import {APP_CONFIG} from '../shared/interface/app-config';
 @Component({
   imports: [
     WeaponListItem,
-    RouterLinkActive,
-    RouterLink,
     DecimalPipe,
     MatPaginator
   ],
