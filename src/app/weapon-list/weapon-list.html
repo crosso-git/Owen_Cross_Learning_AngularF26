@@ -6,6 +6,15 @@
 
   <h1>Weapon List Display Page</h1>
 
+  <mat-paginator
+    [length]="total()"
+    [pageIndex]="pageIndex()"
+    [pageSize]="pageSize()"
+    [pageSizeOptions]="[10, 20, 50]"
+    [showFirstLastButtons]="true"
+    (page)="onPage($event)"
+    aria-label="Page Select" />
+
   <div class="list">
     <h2>Main List</h2>
     @for(weapon of weaponList(); track weapon.id) {
